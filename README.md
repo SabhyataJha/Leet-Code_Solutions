@@ -78,6 +78,7 @@
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/SabhyataJha/Leet-Code_Solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/SabhyataJha/Leet-Code_Solutions/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/SabhyataJha/Leet-Code_Solutions/tree/master/0042-trapping-rain-water) |
+| [0049-group-anagrams](https://github.com/SabhyataJha/Leet-Code_Solutions/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/SabhyataJha/Leet-Code_Solutions/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/SabhyataJha/Leet-Code_Solutions/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/SabhyataJha/Leet-Code_Solutions/tree/master/0075-sort-colors) |
@@ -155,6 +156,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/SabhyataJha/Leet-Code_Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0049-group-anagrams](https://github.com/SabhyataJha/Leet-Code_Solutions/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/SabhyataJha/Leet-Code_Solutions/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/SabhyataJha/Leet-Code_Solutions/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/SabhyataJha/Leet-Code_Solutions/tree/master/0412-fizz-buzz) |
@@ -172,6 +174,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/SabhyataJha/Leet-Code_Solutions/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/SabhyataJha/Leet-Code_Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0049-group-anagrams](https://github.com/SabhyataJha/Leet-Code_Solutions/tree/master/0049-group-anagrams) |
 | [0141-linked-list-cycle](https://github.com/SabhyataJha/Leet-Code_Solutions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/SabhyataJha/Leet-Code_Solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/SabhyataJha/Leet-Code_Solutions/tree/master/0160-intersection-of-two-linked-lists) |
@@ -204,6 +207,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/SabhyataJha/Leet-Code_Solutions/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/SabhyataJha/Leet-Code_Solutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/SabhyataJha/Leet-Code_Solutions/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/SabhyataJha/Leet-Code_Solutions/tree/master/0148-sort-list) |
