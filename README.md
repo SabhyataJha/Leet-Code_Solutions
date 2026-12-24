@@ -156,6 +156,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/SabhyataJha/Leet-Code_Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0006-zigzag-conversion](https://github.com/SabhyataJha/Leet-Code_Solutions/tree/master/0006-zigzag-conversion) |
 | [0049-group-anagrams](https://github.com/SabhyataJha/Leet-Code_Solutions/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/SabhyataJha/Leet-Code_Solutions/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/SabhyataJha/Leet-Code_Solutions/tree/master/0344-reverse-string) |
