@@ -84,6 +84,7 @@
 | [0075-sort-colors](https://github.com/SabhyataJha/Leet-Code_Solutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/SabhyataJha/Leet-Code_Solutions/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/SabhyataJha/Leet-Code_Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0128-longest-consecutive-sequence](https://github.com/SabhyataJha/Leet-Code_Solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/SabhyataJha/Leet-Code_Solutions/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/SabhyataJha/Leet-Code_Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/SabhyataJha/Leet-Code_Solutions/tree/master/0169-majority-element) |
@@ -176,6 +177,7 @@
 | [0001-two-sum](https://github.com/SabhyataJha/Leet-Code_Solutions/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/SabhyataJha/Leet-Code_Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0049-group-anagrams](https://github.com/SabhyataJha/Leet-Code_Solutions/tree/master/0049-group-anagrams) |
+| [0128-longest-consecutive-sequence](https://github.com/SabhyataJha/Leet-Code_Solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/SabhyataJha/Leet-Code_Solutions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/SabhyataJha/Leet-Code_Solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/SabhyataJha/Leet-Code_Solutions/tree/master/0160-intersection-of-two-linked-lists) |
@@ -332,4 +334,8 @@
 |  |
 | ------- |
 | [0295-find-median-from-data-stream](https://github.com/SabhyataJha/Leet-Code_Solutions/tree/master/0295-find-median-from-data-stream) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/SabhyataJha/Leet-Code_Solutions/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
