@@ -79,6 +79,7 @@
 | [0035-search-insert-position](https://github.com/SabhyataJha/Leet-Code_Solutions/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/SabhyataJha/Leet-Code_Solutions/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/SabhyataJha/Leet-Code_Solutions/tree/master/0049-group-anagrams) |
+| [0051-n-queens](https://github.com/SabhyataJha/Leet-Code_Solutions/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/SabhyataJha/Leet-Code_Solutions/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/SabhyataJha/Leet-Code_Solutions/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/SabhyataJha/Leet-Code_Solutions/tree/master/0075-sort-colors) |
@@ -338,4 +339,12 @@
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/SabhyataJha/Leet-Code_Solutions/tree/master/0128-longest-consecutive-sequence) |
+## Backtracking
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/SabhyataJha/Leet-Code_Solutions/tree/master/0051-n-queens) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/SabhyataJha/Leet-Code_Solutions/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
